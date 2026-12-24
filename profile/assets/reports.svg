@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="44" viewBox="0 0 145 44">
+  <title>Report a bug</title>
+  <rect x="1" y="1" width="143" height="42" rx="21" fill="#12344d" stroke="#48cafa"/>
+  <text x="50%" y="27" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold">Report a bug</text>
+</svg>
