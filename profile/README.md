@@ -97,4 +97,4 @@ This GitHub page is the community profile for TT+ Viewer. The upstream [Aurora V
 
 TT+ Viewer is licensed under the [GNU General Public License v3](https://www.gnu.org/licenses/gpl-3.0.html). The optional translation service has separate usage terms. We thank the Aurora Viewer contributors and the open-source projects behind the viewer.
 
-© 2026 TT+ Viewer contributors. This software is not provided or supported by Linden Lab, the makers of Second Life. Second Life is a trademark of Linden Research, Inc.
+© 2027 TT+ Viewer contributors. This software is not provided or supported by Linden Lab, the makers of Second Life. Second Life is a trademark of Linden Research, Inc.
