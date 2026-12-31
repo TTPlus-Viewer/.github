@@ -72,6 +72,15 @@ Review your balance in **Translator → My account**. To buy more, use your TT I
 
 Translation sends selected text and optional context through TT+ to Google Gemini. Read the [privacy notice](https://ttplus.download/privacy/) before using translation.
 
+## Security and transparency
+
+**The current Windows release (1.0.2) is unsigned.** We have applied to the SignPath Foundation and are awaiting a decision. If Windows blocks a file, stop and contact us. Keep Windows security protections enabled.
+
+- **Verify your download.** Compare the SHA-256 of your installer or ZIP with the [published hashes and PowerShell instructions](https://ttplus.download/security/).
+- **Review the source.** Compare the [release source](https://github.com/TTPlus-Viewer/TTPlus/tree/v1.0.2) with the [Windows build workflow](https://github.com/TTPlus-Viewer/TTPlus/actions/workflows/windows.yml). The automated verification build was added after the release.
+- **Understand updates.** The updater verifies a signed release manifest and checks the package hash. Windows publisher verification is a separate step.
+- **Know what is shared.** Review [data flows](https://github.com/TTPlus-Viewer/TTPlus/blob/ttplus/1.0.2/DATA-FLOWS.md) and [report security concerns privately](https://github.com/TTPlus-Viewer/TTPlus/security/policy).
+
 [Check your download](https://ttplus.download/security/) · [Code signing policy](https://github.com/TTPlus-Viewer/TTPlus/blob/ttplus/1.0.2/CODE_SIGNING.md) · [Source code](https://github.com/TTPlus-Viewer/TTPlus)
 
 ## Feedback and support
