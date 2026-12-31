@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ttplus.download/#apply"><img src="https://raw.githubusercontent.com/TTPlus-Viewer/.github/main/profile/assets/access.svg" alt="Request Early Access" height="44"></a>
+  <a href="https://ttplus.download/download/"><img src="https://raw.githubusercontent.com/TTPlus-Viewer/.github/main/profile/assets/download.svg" alt="Download TT+ for free" height="44"></a>
   <a href="https://ttplus.download/#demo"><img src="https://raw.githubusercontent.com/TTPlus-Viewer/.github/main/profile/assets/demo.svg" alt="Try the demo" height="44"></a>
   <a href="https://discord.gg/7rYRssv2Xj"><img src="https://raw.githubusercontent.com/TTPlus-Viewer/.github/main/profile/assets/discord.svg" alt="Join Discord" height="44"></a>
   <a href="https://ttplus.download/reports/"><img src="https://raw.githubusercontent.com/TTPlus-Viewer/.github/main/profile/assets/reports.svg" alt="Report a bug" height="44"></a>
@@ -14,7 +14,7 @@
   <a href="https://ttplus.download/#requirements">System requirements</a> ·
   <a href="https://ttplus.download/#news">News</a> ·
   <a href="https://ttplus.download/#faq">FAQ</a> ·
-  <a href="https://ttplus.download/privacy/">Privacy</a>
+  <a href="https://ttplus.download/security/">Security and trust</a> · <a href="https://ttplus.download/privacy/">Privacy</a>
 </p>
 
 ## Why TT+?
@@ -38,16 +38,18 @@ Write a message in your language. Your friend reads it in theirs. When they repl
 | **Profile bios** | See the credit cost before translating a bio. The viewer can reuse a saved translation for the same account. |
 | **Encounters** | Open a profile to see when and where you met. Start from a place to find people you met there. Exclude places or clear your local history. |
 | **Language flags** | Show the interface language a resident shares beside their name and in Nearby. Flags do not identify nationality or change translation settings. |
+| **Inventory** | Label items, filter by label and compare duplicates by folder or type. |
+| **Outfits and shopping** | Choose a starting AO pose for each outfit and save products, prices and locations to your wishlist. |
 | **Appearance** | Read conversations in left and right message bubbles. Use the rounded glass controls and choose whether to show falling characters on the login screen. |
 | **News and updates** | Read TT+ announcements and check for viewer updates from the login screen or Preferences. |
 
-[Explore the interactive feature examples](https://ttplus.download/#features)
+[Explore all features](https://ttplus.download/features/)
 
 ## Get started on Windows
 
 1. **Check your PC.** TT+ is currently available for 64-bit Windows 10 and 11. Compare your hardware with the table below.
-2. **[Request Early Access](https://ttplus.download/#apply).** Applying requires no payment. If approved, you will receive instructions before payment and license delivery.
-3. **Activate your code.** Open **License** on the login screen or in Preferences. You can activate before choosing an avatar.
+2. **[Download TT+ for free](https://ttplus.download/download/).** Choose the Windows installer or the portable ZIP. No application or purchase is required.
+3. **Sign in with your Second Life account.** Run the installer or extract the entire ZIP and open TT+.exe. Windows binaries are currently unsigned. If Windows blocks a file, stop and [contact support](https://ttplus.download/help/).
 4. **Start a conversation.** Enable chat translation in TT+ options. In a private chat, choose your language and your contact’s language, then switch translation on for that conversation.
 
 ### System requirements
@@ -62,15 +64,15 @@ Write a message in your language. Your friend reads it in theirs. When they repl
 
 A broadband connection is required. [See the full hardware list, including integrated graphics](https://ttplus.download/#requirements).
 
-## Translation plans and privacy
+## Translation credits and privacy
 
-Early Access includes **500 credits for 30 days from activation**. One PC can use multiple avatars sharing the same balance. Renewal is manual. Check the [current price and terms](https://ttplus.download/#faq) before applying.
+TT+ is free to download. Optional AI translation uses credits shared by avatars on the same PC. Credits do not expire. If you run out, you can continue using the viewer without translation.
 
-- A chat translation uses one credit. A bio uses one credit per 500 characters, rounded up.
-- If the plan expires or credits run out, you can keep using the viewer. AI translation pauses.
-- Translation is optional. TT+ sends text and any enabled conversation context to an external AI service. TT+ servers do not archive conversations. Local chat history depends on your viewer settings.
+Review your balance in **Translator → My account**. To buy more, use your TT ID at the in-world vendor with a linked avatar. [Check current prices](https://ttplus.download/#apply) · [Service terms](https://ttplus.download/terms/)
 
-[Read the privacy notice](https://ttplus.download/privacy/) before enabling translation.
+Translation sends selected text and optional context through TT+ to Google Gemini. Read the [privacy notice](https://ttplus.download/privacy/) before using translation.
+
+[Check your download](https://ttplus.download/security/) · [Code signing policy](https://github.com/TTPlus-Viewer/TTPlus/blob/ttplus/1.0.2/CODE_SIGNING.md) · [Source code](https://github.com/TTPlus-Viewer/TTPlus)
 
 ## Feedback and support
 
@@ -78,7 +80,7 @@ Early Access includes **500 credits for 30 days from activation**. One PC can us
 
 **Have an idea or a translation suggestion?** [Join Discord](https://discord.gg/7rYRssv2Xj). For translation feedback, include the language pair and a fictional example.
 
-**Security concerns** should go through the private report form. Please keep sensitive details out of public discussions. Never send passwords, keys or authentication codes.
+**Security concerns** should be sent privately to [contact@ttplus.download](mailto:contact@ttplus.download). Please keep sensitive details out of public discussions. Never send passwords, keys or authentication codes.
 
 ## Project and license
 
